@@ -1,8 +1,8 @@
 {
- "key": "1194f0c9",
- "stars": 2,
- "contributions": 203,
- "repos": 10,
+ "key": "63948ea",
+ "stars": 3,
+ "contributions": 201,
+ "repos": 9,
  "followers": 0,
  "languages": [
   [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 27,
     "today": false
    },
@@ -148,7 +148,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 6
  },
  "pins": [],
@@ -170,6 +170,15 @@
    ]
   },
   {
+   "name": "quarsar-openio",
+   "url": "https://github.com/RubCut/quarsar-openio",
+   "text": "Замена com.yandex.io.sdk с расширенными возможностями кастомизации и оптимизации!",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "GeminiStation",
    "url": "https://github.com/RubCut/GeminiStation",
    "text": "",
@@ -184,24 +193,6 @@
    "text": "Adds AI news target that will fetch news about any theme you want trough AI API's like Gemini, OpenAI and more.",
    "fork": false,
    "stars": 1,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "TIkTok-Moduled",
-   "url": "https://github.com/RubCut/TIkTok-Moduled",
-   "text": "Moduled TikTok framework to modificate original app.",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "quarsar-openio",
-   "url": "https://github.com/RubCut/quarsar-openio",
-   "text": "Замена com.yandex.io.sdk с расширенными возможностями кастомизации и оптимизации!",
-   "fork": false,
-   "stars": 0,
    "language": "Kotlin",
    "topics": []
   },
