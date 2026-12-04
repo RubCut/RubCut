@@ -1,13 +1,13 @@
 {
- "key": "2e5b57d4",
- "stars": 3,
- "contributions": 292,
+ "key": "5f69a448",
+ "stars": 5,
+ "contributions": 296,
  "repos": 12,
  "followers": 1,
  "languages": [
   [
    "Java",
-   2756322
+   3047611
   ],
   [
    "Kotlin",
@@ -131,11 +131,15 @@
     "today": false
    },
    {
-    "c": 15,
+    "c": 19,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -160,6 +164,15 @@
     "api",
     "api-integration"
    ]
+  },
+  {
+   "name": "TIkTok-Moduled",
+   "url": "https://github.com/RubCut/TIkTok-Moduled",
+   "text": "Moduled TikTok framework to modificate original app.",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
+   "topics": []
   },
   {
    "name": "quarsar-openio",
@@ -201,15 +214,6 @@
    "name": "TModuled-OFRepo",
    "url": "https://github.com/RubCut/TModuled-OFRepo",
    "text": "Official repository of modules for TikTok Moduled!",
-   "fork": false,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "TIkTok-Moduled",
-   "url": "https://github.com/RubCut/TIkTok-Moduled",
-   "text": "Moduled TikTok framework to modificate original app.",
    "fork": false,
    "stars": 0,
    "language": "Java",
