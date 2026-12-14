@@ -1,13 +1,13 @@
 {
- "key": "35eeb176",
- "stars": 5,
- "contributions": 318,
- "repos": 12,
+ "key": "e5b08341",
+ "stars": 6,
+ "contributions": 308,
+ "repos": 10,
  "followers": 1,
  "languages": [
   [
    "Java",
-   4079640
+   4051759
   ],
   [
    "Kotlin",
@@ -134,25 +134,18 @@
  "pins": [],
  "all": [
   {
-   "name": "ZeroAPI",
-   "url": "https://github.com/RubCut/ZeroAPI",
-   "text": "ZeroAPI Free: Turn ChatGPT, DeepSeek, Gemini, Kimi, GLM, Qwen, Arena or Meta AI into a OpenAI Based API!. Browser extension + local server. Run any AI For free!",
-   "fork": true,
-   "stars": 8,
-   "language": "JavaScript",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-agents",
-    "ai-tools",
-    "api",
-    "api-integration"
-   ]
-  },
-  {
    "name": "TIkTok-Moduled",
    "url": "https://github.com/RubCut/TIkTok-Moduled",
    "text": "Moduled TikTok framework to modificate original app.",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "GeminiStation",
+   "url": "https://github.com/RubCut/GeminiStation",
+   "text": "",
    "fork": false,
    "stars": 2,
    "language": "Java",
@@ -165,15 +158,6 @@
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "GeminiStation",
-   "url": "https://github.com/RubCut/GeminiStation",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "Java",
    "topics": []
   },
   {
@@ -234,15 +218,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "Couchy-Apps-Menu-Addon",
-   "url": "https://github.com/RubCut/Couchy-Apps-Menu-Addon",
-   "text": "later",
-   "fork": false,
-   "stars": 0,
-   "language": "Java",
    "topics": []
   },
   {
