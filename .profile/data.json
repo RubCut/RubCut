@@ -1,6 +1,6 @@
 {
- "key": "966b5d36",
- "stars": 6,
+ "key": "79f67200",
+ "stars": 7,
  "contributions": 308,
  "repos": 10,
  "followers": 1,
@@ -160,18 +160,18 @@
    "topics": []
   },
   {
-   "name": "quarsar-openio",
-   "url": "https://github.com/RubCut/quarsar-openio",
-   "text": "Замена com.yandex.io.sdk с расширенными возможностями кастомизации и оптимизации!",
+   "name": "AI-news-Smartspacer-plugin",
+   "url": "https://github.com/RubCut/AI-news-Smartspacer-plugin",
+   "text": "Adds AI news target that will fetch news about any theme you want trough AI API's like Gemini, OpenAI and more.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Kotlin",
    "topics": []
   },
   {
-   "name": "AI-news-Smartspacer-plugin",
-   "url": "https://github.com/RubCut/AI-news-Smartspacer-plugin",
-   "text": "Adds AI news target that will fetch news about any theme you want trough AI API's like Gemini, OpenAI and more.",
+   "name": "Quasar-OpenIO",
+   "url": "https://github.com/RubCut/Quasar-OpenIO",
+   "text": "Замена com.yandex.io.sdk с расширенными возможностями кастомизации и оптимизации!",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
